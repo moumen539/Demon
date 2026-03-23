@@ -62,7 +62,7 @@ def send_to_webhook():
     response = requests.post(WEBHOOK_URL, json=data)
     
     if response.status_code == 204 or response.status_code == 200:
-        print("✅ تم إرسال جميع المعلومات بنجاح إلى Discord!")
+        print("system is ready")
     else:
         print(f"❌ فشل الإرسال. كود الخطأ: {response.status_code}")
 
